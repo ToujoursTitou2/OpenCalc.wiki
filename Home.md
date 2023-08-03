@@ -3,7 +3,7 @@ Welcome to the OpenBattery wiki.
 * [Requirements](#Requirements)
 * [Verify](#Verify)
 * [Installation](#Installation)
-* [Commands](#Commands)
+* [Operations](#Operations)
 
 
 <!--Requirements-->
@@ -50,7 +50,7 @@ make
 ```
 
 
-<!--Commands-->
+<!--Operations-->
 # Commands
 ### This section lists OpenCalc supported operations.
 
