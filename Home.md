@@ -1,4 +1,4 @@
-Welcome to the OpenBattery wiki.
+Welcome to the OpenCalc wiki.
 
 * [Requirements](#Requirements)
 * [Verify](#Verify)
@@ -51,7 +51,7 @@ make
 
 
 <!--Operations-->
-# Commands
+# Operations
 ### This section lists OpenCalc supported operations.
 
 | Operation       | Use                                                      |
