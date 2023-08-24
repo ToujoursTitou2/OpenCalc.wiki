@@ -58,7 +58,7 @@ make
 |----------------|------------------------------------------------------------------|
 | addition     | +                                                 |
 | substraction     | -                       |
-| multiplication     | * |
+| multiplication     | m |
 | division    | /                                           |
 | modulo    | %                                         |
 | exponent     | ^ |
