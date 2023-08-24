@@ -63,4 +63,5 @@ make
 | modulo    | %                                         |
 | exponent     | ^ |
 | square root    | sqr                                          |
+| absolute value    | abs                                          |
 
